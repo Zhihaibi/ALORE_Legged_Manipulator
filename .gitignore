@@ -1,0 +1,40 @@
+# Python bytecode and test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+*.egg-info/
+.venv/
+.ipynb_checkpoints/
+
+# Local build trees and ROS workspace outputs
+build/
+devel/
+install/
+.catkin_tools/
+logs/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+/planning_ddr_opt/octomap/bin/
+/planning_ddr_opt/octomap/lib/
+/planning_ddr_opt/nmpc_controller/UAV_CAR_model/UAV_CAR_model_codegen
+
+# Local experiment output and private machine settings
+runs/
+wandb/
+*.log
+.env
+config.local.yaml
+/ckpts/
+/Deployment/B2_deploy/pre_train/
+/Deployment/perception/*.pt
+/Deployment/perception/*.pth
+
+# Editors, thumbnails and patch leftovers
+.thumbs/
+.DS_Store
+*.swp
+*.orig
+*.rej
+*~
